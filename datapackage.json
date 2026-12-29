@@ -1,0 +1,73 @@
+{
+ "name": "yuanrui-printing-plates",
+ "title": "JIANGSU YUANRUI DIGITAL TECHNOLOGY CO., LTD — offset printing plate specifications dataset",
+ "description": "8 published offset printing plate and chemistry products (124 sourced specification rows across 4 groups) from JIANGSU YUANRUI DIGITAL TECHNOLOGY CO., LTD (江苏圆睿数码科技有限公司), Taizhou, Jiangsu, China. Covers process-less thermal CTP, double/single-layer thermal CTP, CTcP (UV-CTP), PS plates, and plate chemistry. Licence: not declared by the publisher (未声明许可). For reuse beyond reference and citation, contact JIANGSU YUANRUI DIGITAL TECHNOLOGY CO., LTD.",
+ "homepage": "https://yuanruiplate.com/data/",
+ "version": "eb3cea9cba82785e",
+ "contributors": [
+  {
+   "title": "JIANGSU YUANRUI DIGITAL TECHNOLOGY CO., LTD",
+   "path": "https://yuanruiplate.com/",
+   "role": "publisher"
+  }
+ ],
+ "resources": [
+  {
+   "name": "specifications",
+   "path": "yuanrui-printing-plates.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "product_id",
+      "type": "string",
+      "description": "Stable product identifier"
+     },
+     {
+      "name": "model",
+      "type": "string",
+      "description": "Plate model code (empty for chemistry products)"
+     },
+     {
+      "name": "group",
+      "type": "string",
+      "description": "Product group slug (thermal-ctp, ctcp, ps, chemistry)"
+     },
+     {
+      "name": "spec_key",
+      "type": "string",
+      "description": "Canonical specification key"
+     },
+     {
+      "name": "value_en",
+      "type": "string",
+      "description": "Specification display value in English"
+     },
+     {
+      "name": "value_zh",
+      "type": "string",
+      "description": "Specification display value in Chinese"
+     },
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "Unit where applicable (typed numeric specs)"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Document reference for the specification row"
+     }
+    ]
+   }
+  },
+  {
+   "name": "specifications-json",
+   "path": "yuanrui-printing-plates.json",
+   "format": "json",
+   "mediatype": "application/json"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, cite the dataset page."
+type: dataset
+title: "JIANGSU YUANRUI DIGITAL TECHNOLOGY CO., LTD — offset printing plate specifications dataset"
+abstract: "8 published offset printing plate and chemistry products (124 sourced specification rows across 4 groups) from JIANGSU YUANRUI DIGITAL TECHNOLOGY CO., LTD (江苏圆睿数码科技有限公司), Taizhou, Jiangsu, China. Covers process-less thermal CTP, double/single-layer thermal CTP, CTcP (UV-CTP), PS plates, and plate chemistry."
+authors:
+  - name: "JIANGSU YUANRUI DIGITAL TECHNOLOGY CO., LTD"
+    website: "https://yuanruiplate.com/"
+    city: "Taizhou"
+    country: "CN"
+version: "eb3cea9cba82785e"
+url: "https://yuanruiplate.com/data/"
+repository-code: "https://github.com/yuanruiplate/yuanruiplate.github.io"
+keywords:
+  - "offset printing plates"
+  - "CTP plate"
+  - "process-less CTP"
+  - "CTcP plate"
+  - "PS plate"
+  - dataset

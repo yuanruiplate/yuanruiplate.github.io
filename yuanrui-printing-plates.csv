@@ -1,0 +1,155 @@
+product_id,model,group,spec_key,value_en,value_zh,unit,source
+processless-thermal-ctp,LC-PL,thermal-ctp,plateType,Process-less Thermal CTP Plate,免处理CTP版,,"Product brochure, p. 4"
+processless-thermal-ctp,LC-PL,thermal-ctp,application,High quality commercial and newspaper printing,高质量商业和报业印刷,,"Product brochure, p. 4"
+processless-thermal-ctp,LC-PL,thermal-ctp,substrate,Electro chemically Grained and Cathodic lithographic Aluminum,电化学砂目以及阴极电镀平版印刷铝版基,,"Product brochure, p. 4"
+processless-thermal-ctp,LC-PL,thermal-ctp,alloy,Standard 1050 and 1060 Alloy,标准1050和1060合金,,"Product brochure, p. 4"
+processless-thermal-ctp,LC-PL,thermal-ctp,coating,"IR sensitive, negative acting",红外敏感，阴图（负性）,,"Product brochure, p. 4"
+processless-thermal-ctp,LC-PL,thermal-ctp,gauge,0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm,0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm,mm,"Product brochure, p. 4"
+processless-thermal-ctp,LC-PL,thermal-ctp,maxWidth,1380 mm,1380 mm,mm,"Product brochure, p. 4"
+processless-thermal-ctp,LC-PL,thermal-ctp,runLength,"80,000–100,000 impressions",8万–10万印,impressions,"Product brochure, p. 4"
+processless-thermal-ctp,LC-PL,thermal-ctp,plateSetters,"Kodak: Trendsetter / Lotem / Magnus
+Fuji: Javelin T9000HS
+Heidelberg: Top setter / Supra setter
+Lüscher: Xpose Plate setter
+Screen: PT-R
+Creo: Scitex","柯达 Kodak: Trendsetter / Lotem / Magnus
+富士 Fuji: Javelin T9000HS
+海德堡 Heidelberg: Top setter / Supra setter
+洛森 Lüscher: Xpose Plate setter
+网屏 Screen: PT-R
+Creo: Scitex",,"Product brochure, p. 4"
+processless-thermal-ctp,LC-PL,thermal-ctp,exposureEnergy,130–150 mJ/cm²,130–150 mJ/cm²,mJ/cm²,"Product brochure, p. 4"
+processless-thermal-ctp,LC-PL,thermal-ctp,spectralSensitivity,"800–850 nm, peak 830 nm",800–850 nm，峰值830 nm,,"Product brochure, p. 4"
+processless-thermal-ctp,LC-PL,thermal-ctp,resolution,1–99% at 300 LPI,1–99% at 300 LPI,,"Product brochure, p. 4"
+processless-thermal-ctp,LC-PL,thermal-ctp,fmCapability,20 micron stochastic,20微米随机,,"Product brochure, p. 4"
+processless-thermal-ctp,LC-PL,thermal-ctp,imageColor,Light blue,淡蓝色,,"Product brochure, p. 4"
+processless-thermal-ctp,LC-PL,thermal-ctp,shelfLife,9 months under recommended storage conditions,推荐储存条件下保存9个月,months,"Product brochure, p. 4"
+processless-thermal-ctp,LC-PL,thermal-ctp,storage,"Stored in a cool and dry environment, away from excessive cold, heat and humidity.",储存在凉爽干燥的环境中，远离过冷、过热或湿度,,"Product brochure, p. 4"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,plateType,Thermal CTP Plate (Double Layer),热敏CTP版（双层涂布）,,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,application,High grade commercial and newspaper printing,高质量商业和报业印刷,,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,substrate,Electro chemically Grained and Cathodic lithographic Aluminum,电化学砂目以及阴极电镀平版印刷铝版基,,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,alloy,Standard 1050 and 1060 Alloy,标准1050和1060合金,,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,coating,"Two-layer system, IR sensitive, positive acting",双层系统，红外敏感，正性型光,,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,gauge,0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm,0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm,mm,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,maxWidth,1380 mm,1380 mm,mm,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,runLength,"100,000–150,000 impressions",10万–15万印,impressions,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,runLengthUv,"45,000–60,000 impressions",4万5–6万印,impressions,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,plateSetters,"Kodak: Trendsetter / Lotem / Magnus
+Fuji: Javelin T9000HS
+Heidelberg: Top setter / Supra setter
+Lüscher: Xpose Plate setter
+Screen: PT-R
+Creo: Scitex","柯达 Kodak: Trendsetter / Lotem / Magnus
+富士 Fuji: Javelin T9000HS
+海德堡 Heidelberg: Top setter / Supra setter
+洛森 Lüscher: Xpose Plate setter
+网屏 Screen: PT-R
+Creo: Scitex",,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,exposureEnergy,110–130 mJ/cm²,110–130 mJ/cm²,mJ/cm²,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,spectralSensitivity,"800–850 nm, peak 830 nm",800–850 nm，峰值830 nm,,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,resolution,1–99% at 200 LPI,1–99% at 200 LPI,,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,fmCapability,20 micron stochastic,20微米随机,,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,imageColor,Blue,蓝色,,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,processor,All brands,适用所有品牌,,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,developer,Kodak Gold Star or Yuanrui DC-II developer,柯达或圆睿DC-II显影液,,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,processingTemperature,23°C ± 2°C,23°C ± 2°C,,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,developingTime,25 ± 5 sec,25 ± 5 sec,,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,replenishment,80–120 ml/m²,80–120 ml/m²,ml/m²,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,safelight,Daylight handling,自然光操作,,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,shelfLife,18 months under recommended storage conditions,推荐储存条件下保存18个月,months,"Product brochure, p. 5"
+double-layer-thermal-ctp,LC-XI,thermal-ctp,storage,"Stored in a cool and dry environment, away from excessive cold, heat and humidity.",储存在凉爽干燥的环境中，远离过冷、过热或湿度,,"Product brochure, p. 5"
+single-layer-thermal-ctp,LC-S,thermal-ctp,plateType,Thermal CTP Plate (Single Layer),热敏CTP版（单层）,,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,application,High grade commercial and newspaper printing,高质量商业和报业印刷,,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,substrate,Electro chemically Grained and Cathodic lithographic Aluminum,电化学砂目以及阴极电镀平版印刷铝版基,,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,alloy,Standard 1050 and 1060 Alloy,标准1050和1060合金,,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,coating,"IR sensitive, positive acting",红外敏感，正性型光,,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,gauge,0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm,0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm,mm,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,maxWidth,1380 mm,1380 mm,mm,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,runLength,"80,000–100,000 impressions","80,000–100,000印",impressions,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,runLengthBaked,"Over 100,000 impressions","100,000印以上",,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,plateSetters,"Kodak: Trendsetter / Lotem / Magnus
+Fuji: Javelin T9000HS
+Heidelberg: Top setter / Supra setter
+Lüscher: Xpose Plate setter
+Screen: PT-R
+Creo: Scitex","Kodak: Trendsetter / Lotem / Magnus
+Fuji: Javelin T9000HS
+Heidelberg: Top setter / Supra setter
+Lüscher: Xpose Plate setter
+Screen: PT-R
+Creo: Scitex",,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,exposureEnergy,100–130 mJ/cm²,100–130 mJ/cm²,mJ/cm²,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,spectralSensitivity,800–850 nm,800–850 nm,,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,resolution,1–99% at 300 LPI,1–99% at 300 LPI,,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,fmCapability,20 micron stochastic,20微米随机,,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,imageColor,Blue,蓝色,,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,processor,All brands,适用所有品牌,,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,developer,Kodak Gold Star or Yuanrui DP-II developer,柯达或圆睿DP-II显影液,,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,processingTemperature,25℃ ± 5℃,25℃ ± 5℃,,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,developingTime,25 ± 5 sec,25 ± 5 sec,,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,replenishment,80–120 ml/m²,80–120 ml/m²,ml/m²,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,safelight,Daylight handling,自然光操作,,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,shelfLife,18 months under recommended storage conditions,推荐储存条件下保存18个月,months,Group product pages
+single-layer-thermal-ctp,LC-S,thermal-ctp,storage,"Stored in a cool and dry environment, away from excessive cold, heat and humidity.",储存在凉爽干燥的环境中，远离过冷、过热或湿度,,Group product pages
+double-layer-ctcp,LC-VI,ctcp,plateType,Positive CTcP Plate (Double Layer),阳图型CTcP版（双层涂布）,,"Product brochure, p. 6"
+double-layer-ctcp,LC-VI,ctcp,application,High quality commercial and newspaper printing,高质量商业和报业印刷,,"Product brochure, p. 6"
+double-layer-ctcp,LC-VI,ctcp,substrate,Electro chemically Grained and Cathodic lithographic Aluminum,电化学砂目以及阴极电镀平版印刷铝版基,,"Product brochure, p. 6"
+double-layer-ctcp,LC-VI,ctcp,alloy,Standard 1050 and 1060 Alloy,标准1050和1060合金,,"Product brochure, p. 6"
+double-layer-ctcp,LC-VI,ctcp,gauge,0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm,0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm,mm,"Product brochure, p. 6"
+double-layer-ctcp,LC-VI,ctcp,maxWidth,1380 mm,1380 mm,mm,"Product brochure, p. 6"
+double-layer-ctcp,LC-VI,ctcp,runLength,"100,000–150,000 impressions",10万–15万印,impressions,"Product brochure, p. 6"
+double-layer-ctcp,LC-VI,ctcp,plateSetters,"Lüscher, basysPrint, Cron",洛森 Lüscher，贝丝印 basysPrint，科雷 Cron,,"Product brochure, p. 6"
+double-layer-ctcp,LC-VI,ctcp,exposureEnergy,50–70 mJ/cm²,50–70 mJ/cm²,mJ/cm²,"Product brochure, p. 6"
+double-layer-ctcp,LC-VI,ctcp,spectralSensitivity,"400–430 nm, UV laser",400–430 nm，UV激光,,"Product brochure, p. 6"
+double-layer-ctcp,LC-VI,ctcp,resolution,2–99% at LPI 200,2–99% at LPI 200,,"Product brochure, p. 6"
+double-layer-ctcp,LC-VI,ctcp,imageColor,Blue,蓝色,,"Product brochure, p. 6"
+double-layer-ctcp,LC-VI,ctcp,processor,All brands,适用所有品牌,,"Product brochure, p. 6"
+double-layer-ctcp,LC-VI,ctcp,developer,Kodak Gold Star or Yuanrui CTP or CTcP developer,柯达或圆睿CTP显影液或CTcP显影液,,"Product brochure, p. 6"
+double-layer-ctcp,LC-VI,ctcp,processingTemperature,23°C ± 2°C,23°C ± 2°C,,"Product brochure, p. 6"
+double-layer-ctcp,LC-VI,ctcp,developingTime,25 ± 5 sec,25 ± 5 sec,,"Product brochure, p. 6"
+double-layer-ctcp,LC-VI,ctcp,replenishment,80–120 ml/m²,80–120 ml/m²,ml/m²,"Product brochure, p. 6"
+double-layer-ctcp,LC-VI,ctcp,safelight,Handle under yellow safelight (UV free),黄色安全灯（避免UV）下操作,,"Product brochure, p. 6"
+double-layer-ctcp,LC-VI,ctcp,shelfLife,18 months under recommended storage conditions,推荐储存条件下保存18个月,months,"Product brochure, p. 6"
+double-layer-ctcp,LC-VI,ctcp,storage,"Stored in a cool and dry environment, away from excessive cold, heat and humidity.",储存在凉爽干燥的环境中，远离过冷、过热或湿度,,"Product brochure, p. 6"
+single-layer-ctcp,LC-III,ctcp,plateType,Positive CTcP Plate (Single Layer),单层阳图型CTcP版,,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,application,High quality commercial and newspaper printing,高质量商业和报业印刷,,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,substrate,Electro chemically Grained and Cathodic lithographic Aluminum,电化学砂目以及阴极电镀平版印刷铝版基,,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,alloy,Standard 1050 and 1060 Alloy,标准1050和1060合金,,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,gauge,0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm,0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm,mm,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,maxWidth,1380 mm,1380 mm,mm,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,runLength,"80,000–100,000 impressions",8万–10万印,impressions,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,runLengthBaked,"Over 100,000 impressions",10万印以上,,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,plateSetters,"Lüscher, basysPrint, Cron",洛森 Lüscher，贝丝印 basysPrint，科雷 Cron,,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,exposureEnergy,50–70 mJ/cm²,50–70 mJ/cm²,mJ/cm²,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,spectralSensitivity,"400–430 nm, UV laser",400–430 nm，UV激光,,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,wavelength,405 nm,405 nm,,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,resolution,2–99% at LPI 200,2–99% at LPI 200,,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,coatingColor,Blue,蓝色,,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,processor,All brands,适用所有品牌,,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,developer,Kodak Gold Star or Yuanrui CTP or CTcP developer,柯达或圆睿CTP显影液或CTcP显影液,,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,processingTemperature,23°C ± 2°C,23°C ± 2°C,,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,developingTime,25 ± 5 sec,25 ± 5 sec,,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,replenishment,80–120 ml/m²,80–120 ml/m²,ml/m²,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,safelight,Handle under yellow safelight (UV free),黄色安全灯（避免UV）下操作,,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,shelfLife,18 months under recommended storage conditions,推荐储存条件下保存18个月,months,"Product brochure, p. 7"
+single-layer-ctcp,LC-III,ctcp,storage,"Stored in a cool and dry environment, away from excessive cold, heat and humidity.",储存在凉爽干燥的环境中，远离过冷、过热或湿度,,"Product brochure, p. 7"
+positive-ps,LC-I,ps,plateType,Positive PS Plate,阳图型PS版,,"Product brochure, p. 8"
+positive-ps,LC-I,ps,application,Commercial and newspaper printing,商业印刷和报业印刷,,"Product brochure, p. 8"
+positive-ps,LC-I,ps,substrate,Electro chemically Grained and Cathodic lithographic Aluminum,电化学砂目以及阴极电镀平版印刷铝版基,,"Product brochure, p. 8"
+positive-ps,LC-I,ps,alloy,Standard 1050 and 1060 Alloy,标准1050和1060合金,,"Product brochure, p. 8"
+positive-ps,LC-I,ps,gauge,0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm,0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm,mm,"Product brochure, p. 8"
+positive-ps,LC-I,ps,maxWidth,1380 mm,1380 mm,mm,"Product brochure, p. 8"
+positive-ps,LC-I,ps,runLength,"50,000–80,000 impressions",5万–8万印,impressions,"Product brochure, p. 8"
+positive-ps,LC-I,ps,runLengthBaked,"Over 100,000 impressions",10万印以上,,"Product brochure, p. 8"
+positive-ps,LC-I,ps,exposureEnergy,130–180 mJ/cm²,130–180 mJ/cm²,mJ/cm²,"Product brochure, p. 8"
+positive-ps,LC-I,ps,lampPower,3000–5000 W,3000–5000 W,,"Product brochure, p. 8"
+positive-ps,LC-I,ps,wavelength,320–405 nm,320–405 nm,,"Product brochure, p. 8"
+positive-ps,LC-I,ps,resolution,2–98% LPI 200,2–98% LPI 200,,"Product brochure, p. 8"
+positive-ps,LC-I,ps,coatingColor,Green,绿色,,"Product brochure, p. 8"
+positive-ps,LC-I,ps,processor,"All brands, or manual processing",适用于所有品牌或者人工操作,,"Product brochure, p. 8"
+positive-ps,LC-I,ps,developer,Kodak Gold Star or Yuanrui PS or 4% Na₂SiO₃ developer,柯达或圆睿PS显影液或4%硅酸钠显影液,,"Product brochure, p. 8"
+positive-ps,LC-I,ps,processingTemperature,23°C ± 2°C,23°C ± 2°C,,"Product brochure, p. 8"
+positive-ps,LC-I,ps,developingTime,25 ± 5 sec,25 ± 5 sec,,"Product brochure, p. 8"
+positive-ps,LC-I,ps,safelight,Handle under yellow safelight (UV free),黄色安全灯（避免UV）下操作,,"Product brochure, p. 8"
+positive-ps,LC-I,ps,shelfLife,18 months under recommended storage conditions,推荐储存条件下保存18个月,months,"Product brochure, p. 8"
+positive-ps,LC-I,ps,storage,"Stored in a cool and dry environment, away from excessive cold, heat and humidity.",储存在凉爽干燥的环境中，远离过冷、过热或湿度,,"Product brochure, p. 8"

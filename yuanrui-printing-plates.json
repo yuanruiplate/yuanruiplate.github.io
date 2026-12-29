@@ -1,0 +1,1848 @@
+{
+ "name": {
+  "en": "Offset printing plate specifications",
+  "zh": "胶印版材规格数据"
+ },
+ "description": {
+  "en": "Technical specifications of the published printing plate models, one record per model, with sources.",
+  "zh": "已发布版材型号的技术规格，每个型号一条记录，附来源。"
+ },
+ "publisher": "JIANGSU YUANRUI DIGITAL TECHNOLOGY CO., LTD",
+ "url": "https://yuanruiplate.com/data/",
+ "version": "eb3cea9cba82785e",
+ "fields": [
+  "product_id",
+  "model",
+  "group",
+  "spec_key",
+  "value_en",
+  "value_zh",
+  "unit",
+  "source"
+ ],
+ "products": [
+  {
+   "id": "processless-thermal-ctp",
+   "model": "LC-PL",
+   "group": "thermal-ctp",
+   "name": {
+    "en": "Process-less thermal CTP plate LC-PL",
+    "zh": "免处理热敏CTP版 LC-PL"
+   },
+   "url": "https://yuanruiplate.com/products/processless-thermal-ctp-plate/",
+   "source": [
+    "Product brochure, p. 4"
+   ],
+   "specs": [
+    {
+     "key": "plateType",
+     "label": {
+      "en": "Plate Type",
+      "zh": "版材类型"
+     },
+     "value": {
+      "en": "Process-less Thermal CTP Plate",
+      "zh": "免处理CTP版"
+     },
+     "source": "Product brochure, p. 4"
+    },
+    {
+     "key": "application",
+     "label": {
+      "en": "Application",
+      "zh": "用途"
+     },
+     "value": {
+      "en": "High quality commercial and newspaper printing",
+      "zh": "高质量商业和报业印刷"
+     },
+     "source": "Product brochure, p. 4"
+    },
+    {
+     "key": "substrate",
+     "label": {
+      "en": "Substrate",
+      "zh": "基底"
+     },
+     "value": {
+      "en": "Electro chemically Grained and Cathodic lithographic Aluminum",
+      "zh": "电化学砂目以及阴极电镀平版印刷铝版基"
+     },
+     "source": "Product brochure, p. 4"
+    },
+    {
+     "key": "alloy",
+     "label": {
+      "en": "Aluminum alloy",
+      "zh": "铝合金"
+     },
+     "value": {
+      "en": "Standard 1050 and 1060 Alloy",
+      "zh": "标准1050和1060合金"
+     },
+     "source": "Product brochure, p. 4"
+    },
+    {
+     "key": "coating",
+     "label": {
+      "en": "Coating",
+      "zh": "涂层"
+     },
+     "value": {
+      "en": "IR sensitive, negative acting",
+      "zh": "红外敏感，阴图（负性）"
+     },
+     "source": "Product brochure, p. 4"
+    },
+    {
+     "key": "gauge",
+     "label": {
+      "en": "Gauge",
+      "zh": "厚度"
+     },
+     "value": {
+      "en": "0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm",
+      "zh": "0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm"
+     },
+     "typed": {
+      "values": [
+       0.15,
+       0.2,
+       0.25,
+       0.3,
+       0.4
+      ],
+      "unit": "mm"
+     },
+     "source": "Product brochure, p. 4"
+    },
+    {
+     "key": "maxWidth",
+     "label": {
+      "en": "Maximum short grain width",
+      "zh": "最大宽度"
+     },
+     "value": {
+      "en": "1380 mm",
+      "zh": "1380 mm"
+     },
+     "typed": {
+      "values": [
+       1380
+      ],
+      "unit": "mm"
+     },
+     "source": "Product brochure, p. 4"
+    },
+    {
+     "key": "runLength",
+     "label": {
+      "en": "Length of Run",
+      "zh": "耐印率"
+     },
+     "value": {
+      "en": "80,000–100,000 impressions",
+      "zh": "8万–10万印"
+     },
+     "typed": {
+      "min": 80000,
+      "max": 100000,
+      "unit": "impressions"
+     },
+     "source": "Product brochure, p. 4"
+    },
+    {
+     "key": "plateSetters",
+     "label": {
+      "en": "Plate setters",
+      "zh": "出版机"
+     },
+     "value": {
+      "en": "Kodak: Trendsetter / Lotem / Magnus\nFuji: Javelin T9000HS\nHeidelberg: Top setter / Supra setter\nLüscher: Xpose Plate setter\nScreen: PT-R\nCreo: Scitex",
+      "zh": "柯达 Kodak: Trendsetter / Lotem / Magnus\n富士 Fuji: Javelin T9000HS\n海德堡 Heidelberg: Top setter / Supra setter\n洛森 Lüscher: Xpose Plate setter\n网屏 Screen: PT-R\nCreo: Scitex"
+     },
+     "source": "Product brochure, p. 4"
+    },
+    {
+     "key": "exposureEnergy",
+     "label": {
+      "en": "Exposure energy",
+      "zh": "曝光能量"
+     },
+     "value": {
+      "en": "130–150 mJ/cm²",
+      "zh": "130–150 mJ/cm²"
+     },
+     "typed": {
+      "min": 130,
+      "max": 150,
+      "unit": "mJ/cm²"
+     },
+     "source": "Product brochure, p. 4"
+    },
+    {
+     "key": "spectralSensitivity",
+     "label": {
+      "en": "Spectral Sensitivity",
+      "zh": "感光度"
+     },
+     "value": {
+      "en": "800–850 nm, peak 830 nm",
+      "zh": "800–850 nm，峰值830 nm"
+     },
+     "source": "Product brochure, p. 4"
+    },
+    {
+     "key": "resolution",
+     "label": {
+      "en": "Resolution",
+      "zh": "分辨率"
+     },
+     "value": {
+      "en": "1–99% at 300 LPI",
+      "zh": "1–99% at 300 LPI"
+     },
+     "source": "Product brochure, p. 4"
+    },
+    {
+     "key": "fmCapability",
+     "label": {
+      "en": "FM capability",
+      "zh": "FM能力"
+     },
+     "value": {
+      "en": "20 micron stochastic",
+      "zh": "20微米随机"
+     },
+     "source": "Product brochure, p. 4"
+    },
+    {
+     "key": "imageColor",
+     "label": {
+      "en": "Image color",
+      "zh": "成像颜色"
+     },
+     "value": {
+      "en": "Light blue",
+      "zh": "淡蓝色"
+     },
+     "source": "Product brochure, p. 4"
+    },
+    {
+     "key": "shelfLife",
+     "label": {
+      "en": "Shelf Life",
+      "zh": "保存期限"
+     },
+     "value": {
+      "en": "9 months under recommended storage conditions",
+      "zh": "推荐储存条件下保存9个月"
+     },
+     "typed": {
+      "values": [
+       9
+      ],
+      "unit": "months"
+     },
+     "source": "Product brochure, p. 4"
+    },
+    {
+     "key": "storage",
+     "label": {
+      "en": "Storage and handling",
+      "zh": "储存和处理"
+     },
+     "value": {
+      "en": "Stored in a cool and dry environment, away from excessive cold, heat and humidity.",
+      "zh": "储存在凉爽干燥的环境中，远离过冷、过热或湿度"
+     },
+     "source": "Product brochure, p. 4"
+    }
+   ]
+  },
+  {
+   "id": "double-layer-thermal-ctp",
+   "model": "LC-XI",
+   "group": "thermal-ctp",
+   "name": {
+    "en": "Double-layer thermal CTP plate LC-XI",
+    "zh": "双层热敏CTP版 LC-XI"
+   },
+   "url": "https://yuanruiplate.com/products/double-layer-thermal-ctp-plate/",
+   "source": [
+    "Product brochure, p. 5"
+   ],
+   "specs": [
+    {
+     "key": "plateType",
+     "label": {
+      "en": "Plate Type",
+      "zh": "版材类型"
+     },
+     "value": {
+      "en": "Thermal CTP Plate (Double Layer)",
+      "zh": "热敏CTP版（双层涂布）"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "application",
+     "label": {
+      "en": "Application",
+      "zh": "用途"
+     },
+     "value": {
+      "en": "High grade commercial and newspaper printing",
+      "zh": "高质量商业和报业印刷"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "substrate",
+     "label": {
+      "en": "Substrate",
+      "zh": "基底"
+     },
+     "value": {
+      "en": "Electro chemically Grained and Cathodic lithographic Aluminum",
+      "zh": "电化学砂目以及阴极电镀平版印刷铝版基"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "alloy",
+     "label": {
+      "en": "Aluminum alloy",
+      "zh": "铝合金"
+     },
+     "value": {
+      "en": "Standard 1050 and 1060 Alloy",
+      "zh": "标准1050和1060合金"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "coating",
+     "label": {
+      "en": "Coating",
+      "zh": "涂层"
+     },
+     "value": {
+      "en": "Two-layer system, IR sensitive, positive acting",
+      "zh": "双层系统，红外敏感，正性型光"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "gauge",
+     "label": {
+      "en": "Gauge",
+      "zh": "厚度"
+     },
+     "value": {
+      "en": "0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm",
+      "zh": "0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm"
+     },
+     "typed": {
+      "values": [
+       0.15,
+       0.2,
+       0.25,
+       0.3,
+       0.4
+      ],
+      "unit": "mm"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "maxWidth",
+     "label": {
+      "en": "Maximum short grain width",
+      "zh": "最大宽度"
+     },
+     "value": {
+      "en": "1380 mm",
+      "zh": "1380 mm"
+     },
+     "typed": {
+      "values": [
+       1380
+      ],
+      "unit": "mm"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "runLength",
+     "label": {
+      "en": "Length of Run",
+      "zh": "耐印率"
+     },
+     "value": {
+      "en": "100,000–150,000 impressions",
+      "zh": "10万–15万印"
+     },
+     "typed": {
+      "min": 100000,
+      "max": 150000,
+      "unit": "impressions"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "runLengthUv",
+     "label": {
+      "en": "Length of Run",
+      "zh": "耐印率"
+     },
+     "value": {
+      "en": "45,000–60,000 impressions",
+      "zh": "4万5–6万印"
+     },
+     "typed": {
+      "min": 45000,
+      "max": 60000,
+      "unit": "impressions"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "plateSetters",
+     "label": {
+      "en": "Plate setters",
+      "zh": "出版机"
+     },
+     "value": {
+      "en": "Kodak: Trendsetter / Lotem / Magnus\nFuji: Javelin T9000HS\nHeidelberg: Top setter / Supra setter\nLüscher: Xpose Plate setter\nScreen: PT-R\nCreo: Scitex",
+      "zh": "柯达 Kodak: Trendsetter / Lotem / Magnus\n富士 Fuji: Javelin T9000HS\n海德堡 Heidelberg: Top setter / Supra setter\n洛森 Lüscher: Xpose Plate setter\n网屏 Screen: PT-R\nCreo: Scitex"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "exposureEnergy",
+     "label": {
+      "en": "Exposure energy",
+      "zh": "曝光能量"
+     },
+     "value": {
+      "en": "110–130 mJ/cm²",
+      "zh": "110–130 mJ/cm²"
+     },
+     "typed": {
+      "min": 110,
+      "max": 130,
+      "unit": "mJ/cm²"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "spectralSensitivity",
+     "label": {
+      "en": "Spectral Sensitivity",
+      "zh": "感光度"
+     },
+     "value": {
+      "en": "800–850 nm, peak 830 nm",
+      "zh": "800–850 nm，峰值830 nm"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "resolution",
+     "label": {
+      "en": "Resolution",
+      "zh": "分辨率"
+     },
+     "value": {
+      "en": "1–99% at 200 LPI",
+      "zh": "1–99% at 200 LPI"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "fmCapability",
+     "label": {
+      "en": "FM capability",
+      "zh": "FM能力"
+     },
+     "value": {
+      "en": "20 micron stochastic",
+      "zh": "20微米随机"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "imageColor",
+     "label": {
+      "en": "Image color",
+      "zh": "成像颜色"
+     },
+     "value": {
+      "en": "Blue",
+      "zh": "蓝色"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "processor",
+     "label": {
+      "en": "Processor",
+      "zh": "显影机"
+     },
+     "value": {
+      "en": "All brands",
+      "zh": "适用所有品牌"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "developer",
+     "label": {
+      "en": "Developer",
+      "zh": "显影液"
+     },
+     "value": {
+      "en": "Kodak Gold Star or Yuanrui DC-II developer",
+      "zh": "柯达或圆睿DC-II显影液"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "processingTemperature",
+     "label": {
+      "en": "Processing temperature",
+      "zh": "处理温度"
+     },
+     "value": {
+      "en": "23°C ± 2°C",
+      "zh": "23°C ± 2°C"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "developingTime",
+     "label": {
+      "en": "Developing time",
+      "zh": "显影时间"
+     },
+     "value": {
+      "en": "25 ± 5 sec",
+      "zh": "25 ± 5 sec"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "replenishment",
+     "label": {
+      "en": "Dynamic Supplement",
+      "zh": "动态补充量"
+     },
+     "value": {
+      "en": "80–120 ml/m²",
+      "zh": "80–120 ml/m²"
+     },
+     "typed": {
+      "min": 80,
+      "max": 120,
+      "unit": "ml/m²"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "safelight",
+     "label": {
+      "en": "Safelight",
+      "zh": "安全灯"
+     },
+     "value": {
+      "en": "Daylight handling",
+      "zh": "自然光操作"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "shelfLife",
+     "label": {
+      "en": "Shelf Life",
+      "zh": "保存期限"
+     },
+     "value": {
+      "en": "18 months under recommended storage conditions",
+      "zh": "推荐储存条件下保存18个月"
+     },
+     "typed": {
+      "values": [
+       18
+      ],
+      "unit": "months"
+     },
+     "source": "Product brochure, p. 5"
+    },
+    {
+     "key": "storage",
+     "label": {
+      "en": "Storage and handling",
+      "zh": "储存和处理"
+     },
+     "value": {
+      "en": "Stored in a cool and dry environment, away from excessive cold, heat and humidity.",
+      "zh": "储存在凉爽干燥的环境中，远离过冷、过热或湿度"
+     },
+     "source": "Product brochure, p. 5"
+    }
+   ]
+  },
+  {
+   "id": "single-layer-thermal-ctp",
+   "model": "LC-S",
+   "group": "thermal-ctp",
+   "name": {
+    "en": "Single-layer thermal CTP plate LC-S",
+    "zh": "单层热敏CTP版 LC-S"
+   },
+   "url": "https://yuanruiplate.com/products/single-layer-thermal-ctp-plate/",
+   "source": [
+    "Group product pages"
+   ],
+   "specs": [
+    {
+     "key": "plateType",
+     "label": {
+      "en": "Plate Type",
+      "zh": "版材类型"
+     },
+     "value": {
+      "en": "Thermal CTP Plate (Single Layer)",
+      "zh": "热敏CTP版（单层）"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "application",
+     "label": {
+      "en": "Application",
+      "zh": "用途"
+     },
+     "value": {
+      "en": "High grade commercial and newspaper printing",
+      "zh": "高质量商业和报业印刷"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "substrate",
+     "label": {
+      "en": "Substrate",
+      "zh": "基底"
+     },
+     "value": {
+      "en": "Electro chemically Grained and Cathodic lithographic Aluminum",
+      "zh": "电化学砂目以及阴极电镀平版印刷铝版基"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "alloy",
+     "label": {
+      "en": "Aluminum alloy",
+      "zh": "铝合金"
+     },
+     "value": {
+      "en": "Standard 1050 and 1060 Alloy",
+      "zh": "标准1050和1060合金"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "coating",
+     "label": {
+      "en": "Coating",
+      "zh": "涂层"
+     },
+     "value": {
+      "en": "IR sensitive, positive acting",
+      "zh": "红外敏感，正性型光"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "gauge",
+     "label": {
+      "en": "Gauge",
+      "zh": "厚度"
+     },
+     "value": {
+      "en": "0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm",
+      "zh": "0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm"
+     },
+     "typed": {
+      "values": [
+       0.15,
+       0.2,
+       0.25,
+       0.3,
+       0.4
+      ],
+      "unit": "mm"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "maxWidth",
+     "label": {
+      "en": "Maximum short grain width",
+      "zh": "最大宽度"
+     },
+     "value": {
+      "en": "1380 mm",
+      "zh": "1380 mm"
+     },
+     "typed": {
+      "values": [
+       1380
+      ],
+      "unit": "mm"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "runLength",
+     "label": {
+      "en": "Length of Run",
+      "zh": "耐印率"
+     },
+     "value": {
+      "en": "80,000–100,000 impressions",
+      "zh": "80,000–100,000印"
+     },
+     "typed": {
+      "min": 80000,
+      "max": 100000,
+      "unit": "impressions"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "runLengthBaked",
+     "label": {
+      "en": "Length of Run",
+      "zh": "耐印率"
+     },
+     "value": {
+      "en": "Over 100,000 impressions",
+      "zh": "100,000印以上"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "plateSetters",
+     "label": {
+      "en": "Plate setters",
+      "zh": "出版机"
+     },
+     "value": {
+      "en": "Kodak: Trendsetter / Lotem / Magnus\nFuji: Javelin T9000HS\nHeidelberg: Top setter / Supra setter\nLüscher: Xpose Plate setter\nScreen: PT-R\nCreo: Scitex",
+      "zh": "Kodak: Trendsetter / Lotem / Magnus\nFuji: Javelin T9000HS\nHeidelberg: Top setter / Supra setter\nLüscher: Xpose Plate setter\nScreen: PT-R\nCreo: Scitex"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "exposureEnergy",
+     "label": {
+      "en": "Exposure energy",
+      "zh": "曝光能量"
+     },
+     "value": {
+      "en": "100–130 mJ/cm²",
+      "zh": "100–130 mJ/cm²"
+     },
+     "typed": {
+      "min": 100,
+      "max": 130,
+      "unit": "mJ/cm²"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "spectralSensitivity",
+     "label": {
+      "en": "Spectral Sensitivity",
+      "zh": "感光度"
+     },
+     "value": {
+      "en": "800–850 nm",
+      "zh": "800–850 nm"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "resolution",
+     "label": {
+      "en": "Resolution",
+      "zh": "分辨率"
+     },
+     "value": {
+      "en": "1–99% at 300 LPI",
+      "zh": "1–99% at 300 LPI"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "fmCapability",
+     "label": {
+      "en": "FM capability",
+      "zh": "FM能力"
+     },
+     "value": {
+      "en": "20 micron stochastic",
+      "zh": "20微米随机"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "imageColor",
+     "label": {
+      "en": "Image color",
+      "zh": "成像颜色"
+     },
+     "value": {
+      "en": "Blue",
+      "zh": "蓝色"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "processor",
+     "label": {
+      "en": "Processor",
+      "zh": "显影机"
+     },
+     "value": {
+      "en": "All brands",
+      "zh": "适用所有品牌"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "developer",
+     "label": {
+      "en": "Developer",
+      "zh": "显影液"
+     },
+     "value": {
+      "en": "Kodak Gold Star or Yuanrui DP-II developer",
+      "zh": "柯达或圆睿DP-II显影液"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "processingTemperature",
+     "label": {
+      "en": "Processing temperature",
+      "zh": "处理温度"
+     },
+     "value": {
+      "en": "25℃ ± 5℃",
+      "zh": "25℃ ± 5℃"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "developingTime",
+     "label": {
+      "en": "Developing time",
+      "zh": "显影时间"
+     },
+     "value": {
+      "en": "25 ± 5 sec",
+      "zh": "25 ± 5 sec"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "replenishment",
+     "label": {
+      "en": "Dynamic Supplement",
+      "zh": "动态补充量"
+     },
+     "value": {
+      "en": "80–120 ml/m²",
+      "zh": "80–120 ml/m²"
+     },
+     "typed": {
+      "min": 80,
+      "max": 120,
+      "unit": "ml/m²"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "safelight",
+     "label": {
+      "en": "Safelight",
+      "zh": "安全灯"
+     },
+     "value": {
+      "en": "Daylight handling",
+      "zh": "自然光操作"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "shelfLife",
+     "label": {
+      "en": "Shelf Life",
+      "zh": "保存期限"
+     },
+     "value": {
+      "en": "18 months under recommended storage conditions",
+      "zh": "推荐储存条件下保存18个月"
+     },
+     "typed": {
+      "values": [
+       18
+      ],
+      "unit": "months"
+     },
+     "source": "Group product pages"
+    },
+    {
+     "key": "storage",
+     "label": {
+      "en": "Storage and handling",
+      "zh": "储存和处理"
+     },
+     "value": {
+      "en": "Stored in a cool and dry environment, away from excessive cold, heat and humidity.",
+      "zh": "储存在凉爽干燥的环境中，远离过冷、过热或湿度"
+     },
+     "source": "Group product pages"
+    }
+   ]
+  },
+  {
+   "id": "double-layer-ctcp",
+   "model": "LC-VI",
+   "group": "ctcp",
+   "name": {
+    "en": "Double-layer positive CTcP plate LC-VI",
+    "zh": "双层阳图CTcP版 LC-VI"
+   },
+   "url": "https://yuanruiplate.com/products/double-layer-ctcp-plate/",
+   "source": [
+    "Product brochure, p. 6"
+   ],
+   "specs": [
+    {
+     "key": "plateType",
+     "label": {
+      "en": "Plate Type",
+      "zh": "版材类型"
+     },
+     "value": {
+      "en": "Positive CTcP Plate (Double Layer)",
+      "zh": "阳图型CTcP版（双层涂布）"
+     },
+     "source": "Product brochure, p. 6"
+    },
+    {
+     "key": "application",
+     "label": {
+      "en": "Application",
+      "zh": "用途"
+     },
+     "value": {
+      "en": "High quality commercial and newspaper printing",
+      "zh": "高质量商业和报业印刷"
+     },
+     "source": "Product brochure, p. 6"
+    },
+    {
+     "key": "substrate",
+     "label": {
+      "en": "Substrate",
+      "zh": "基底"
+     },
+     "value": {
+      "en": "Electro chemically Grained and Cathodic lithographic Aluminum",
+      "zh": "电化学砂目以及阴极电镀平版印刷铝版基"
+     },
+     "source": "Product brochure, p. 6"
+    },
+    {
+     "key": "alloy",
+     "label": {
+      "en": "Aluminum alloy",
+      "zh": "铝合金"
+     },
+     "value": {
+      "en": "Standard 1050 and 1060 Alloy",
+      "zh": "标准1050和1060合金"
+     },
+     "source": "Product brochure, p. 6"
+    },
+    {
+     "key": "gauge",
+     "label": {
+      "en": "Gauge",
+      "zh": "厚度"
+     },
+     "value": {
+      "en": "0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm",
+      "zh": "0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm"
+     },
+     "typed": {
+      "values": [
+       0.15,
+       0.2,
+       0.25,
+       0.3,
+       0.4
+      ],
+      "unit": "mm"
+     },
+     "source": "Product brochure, p. 6"
+    },
+    {
+     "key": "maxWidth",
+     "label": {
+      "en": "Maximum short grain width",
+      "zh": "最大宽度"
+     },
+     "value": {
+      "en": "1380 mm",
+      "zh": "1380 mm"
+     },
+     "typed": {
+      "values": [
+       1380
+      ],
+      "unit": "mm"
+     },
+     "source": "Product brochure, p. 6"
+    },
+    {
+     "key": "runLength",
+     "label": {
+      "en": "Length of Run",
+      "zh": "耐印率"
+     },
+     "value": {
+      "en": "100,000–150,000 impressions",
+      "zh": "10万–15万印"
+     },
+     "typed": {
+      "min": 100000,
+      "max": 150000,
+      "unit": "impressions"
+     },
+     "source": "Product brochure, p. 6"
+    },
+    {
+     "key": "plateSetters",
+     "label": {
+      "en": "Plate setters",
+      "zh": "出版机"
+     },
+     "value": {
+      "en": "Lüscher, basysPrint, Cron",
+      "zh": "洛森 Lüscher，贝丝印 basysPrint，科雷 Cron"
+     },
+     "source": "Product brochure, p. 6"
+    },
+    {
+     "key": "exposureEnergy",
+     "label": {
+      "en": "Exposure energy",
+      "zh": "曝光能量"
+     },
+     "value": {
+      "en": "50–70 mJ/cm²",
+      "zh": "50–70 mJ/cm²"
+     },
+     "typed": {
+      "min": 50,
+      "max": 70,
+      "unit": "mJ/cm²"
+     },
+     "source": "Product brochure, p. 6"
+    },
+    {
+     "key": "spectralSensitivity",
+     "label": {
+      "en": "Spectral Sensitivity",
+      "zh": "感光度"
+     },
+     "value": {
+      "en": "400–430 nm, UV laser",
+      "zh": "400–430 nm，UV激光"
+     },
+     "source": "Product brochure, p. 6"
+    },
+    {
+     "key": "resolution",
+     "label": {
+      "en": "Resolution",
+      "zh": "分辨率"
+     },
+     "value": {
+      "en": "2–99% at LPI 200",
+      "zh": "2–99% at LPI 200"
+     },
+     "source": "Product brochure, p. 6"
+    },
+    {
+     "key": "imageColor",
+     "label": {
+      "en": "Image color",
+      "zh": "成像颜色"
+     },
+     "value": {
+      "en": "Blue",
+      "zh": "蓝色"
+     },
+     "source": "Product brochure, p. 6"
+    },
+    {
+     "key": "processor",
+     "label": {
+      "en": "Processor",
+      "zh": "显影机"
+     },
+     "value": {
+      "en": "All brands",
+      "zh": "适用所有品牌"
+     },
+     "source": "Product brochure, p. 6"
+    },
+    {
+     "key": "developer",
+     "label": {
+      "en": "Developer",
+      "zh": "显影液"
+     },
+     "value": {
+      "en": "Kodak Gold Star or Yuanrui CTP or CTcP developer",
+      "zh": "柯达或圆睿CTP显影液或CTcP显影液"
+     },
+     "source": "Product brochure, p. 6"
+    },
+    {
+     "key": "processingTemperature",
+     "label": {
+      "en": "Processing temperature",
+      "zh": "处理温度"
+     },
+     "value": {
+      "en": "23°C ± 2°C",
+      "zh": "23°C ± 2°C"
+     },
+     "source": "Product brochure, p. 6"
+    },
+    {
+     "key": "developingTime",
+     "label": {
+      "en": "Developing time",
+      "zh": "显影时间"
+     },
+     "value": {
+      "en": "25 ± 5 sec",
+      "zh": "25 ± 5 sec"
+     },
+     "source": "Product brochure, p. 6"
+    },
+    {
+     "key": "replenishment",
+     "label": {
+      "en": "Dynamic Supplement",
+      "zh": "动态补充量"
+     },
+     "value": {
+      "en": "80–120 ml/m²",
+      "zh": "80–120 ml/m²"
+     },
+     "typed": {
+      "min": 80,
+      "max": 120,
+      "unit": "ml/m²"
+     },
+     "source": "Product brochure, p. 6"
+    },
+    {
+     "key": "safelight",
+     "label": {
+      "en": "Safelight",
+      "zh": "安全灯"
+     },
+     "value": {
+      "en": "Handle under yellow safelight (UV free)",
+      "zh": "黄色安全灯（避免UV）下操作"
+     },
+     "source": "Product brochure, p. 6"
+    },
+    {
+     "key": "shelfLife",
+     "label": {
+      "en": "Shelf Life",
+      "zh": "保存期限"
+     },
+     "value": {
+      "en": "18 months under recommended storage conditions",
+      "zh": "推荐储存条件下保存18个月"
+     },
+     "typed": {
+      "values": [
+       18
+      ],
+      "unit": "months"
+     },
+     "source": "Product brochure, p. 6"
+    },
+    {
+     "key": "storage",
+     "label": {
+      "en": "Storage and handling",
+      "zh": "储存和处理"
+     },
+     "value": {
+      "en": "Stored in a cool and dry environment, away from excessive cold, heat and humidity.",
+      "zh": "储存在凉爽干燥的环境中，远离过冷、过热或湿度"
+     },
+     "source": "Product brochure, p. 6"
+    }
+   ]
+  },
+  {
+   "id": "single-layer-ctcp",
+   "model": "LC-III",
+   "group": "ctcp",
+   "name": {
+    "en": "Single-layer positive CTcP plate LC-III",
+    "zh": "单层阳图CTcP版 LC-III"
+   },
+   "url": "https://yuanruiplate.com/products/single-layer-ctcp-plate/",
+   "source": [
+    "Product brochure, p. 7"
+   ],
+   "specs": [
+    {
+     "key": "plateType",
+     "label": {
+      "en": "Plate Type",
+      "zh": "版材类型"
+     },
+     "value": {
+      "en": "Positive CTcP Plate (Single Layer)",
+      "zh": "单层阳图型CTcP版"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "application",
+     "label": {
+      "en": "Application",
+      "zh": "用途"
+     },
+     "value": {
+      "en": "High quality commercial and newspaper printing",
+      "zh": "高质量商业和报业印刷"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "substrate",
+     "label": {
+      "en": "Substrate",
+      "zh": "基底"
+     },
+     "value": {
+      "en": "Electro chemically Grained and Cathodic lithographic Aluminum",
+      "zh": "电化学砂目以及阴极电镀平版印刷铝版基"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "alloy",
+     "label": {
+      "en": "Aluminum alloy",
+      "zh": "铝合金"
+     },
+     "value": {
+      "en": "Standard 1050 and 1060 Alloy",
+      "zh": "标准1050和1060合金"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "gauge",
+     "label": {
+      "en": "Gauge",
+      "zh": "厚度"
+     },
+     "value": {
+      "en": "0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm",
+      "zh": "0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm"
+     },
+     "typed": {
+      "values": [
+       0.15,
+       0.2,
+       0.25,
+       0.3,
+       0.4
+      ],
+      "unit": "mm"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "maxWidth",
+     "label": {
+      "en": "Maximum short grain width",
+      "zh": "最大宽度"
+     },
+     "value": {
+      "en": "1380 mm",
+      "zh": "1380 mm"
+     },
+     "typed": {
+      "values": [
+       1380
+      ],
+      "unit": "mm"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "runLength",
+     "label": {
+      "en": "Length of Run",
+      "zh": "耐印率"
+     },
+     "value": {
+      "en": "80,000–100,000 impressions",
+      "zh": "8万–10万印"
+     },
+     "typed": {
+      "min": 80000,
+      "max": 100000,
+      "unit": "impressions"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "runLengthBaked",
+     "label": {
+      "en": "Length of Run",
+      "zh": "耐印率"
+     },
+     "value": {
+      "en": "Over 100,000 impressions",
+      "zh": "10万印以上"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "plateSetters",
+     "label": {
+      "en": "Plate setters",
+      "zh": "出版机"
+     },
+     "value": {
+      "en": "Lüscher, basysPrint, Cron",
+      "zh": "洛森 Lüscher，贝丝印 basysPrint，科雷 Cron"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "exposureEnergy",
+     "label": {
+      "en": "Exposure energy",
+      "zh": "曝光能量"
+     },
+     "value": {
+      "en": "50–70 mJ/cm²",
+      "zh": "50–70 mJ/cm²"
+     },
+     "typed": {
+      "min": 50,
+      "max": 70,
+      "unit": "mJ/cm²"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "spectralSensitivity",
+     "label": {
+      "en": "Spectral Sensitivity",
+      "zh": "感光度"
+     },
+     "value": {
+      "en": "400–430 nm, UV laser",
+      "zh": "400–430 nm，UV激光"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "wavelength",
+     "label": {
+      "en": "Photosensitive Wave Length",
+      "zh": "感光波长"
+     },
+     "value": {
+      "en": "405 nm",
+      "zh": "405 nm"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "resolution",
+     "label": {
+      "en": "Resolution",
+      "zh": "分辨率"
+     },
+     "value": {
+      "en": "2–99% at LPI 200",
+      "zh": "2–99% at LPI 200"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "coatingColor",
+     "label": {
+      "en": "Coating color",
+      "zh": "涂层颜色"
+     },
+     "value": {
+      "en": "Blue",
+      "zh": "蓝色"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "processor",
+     "label": {
+      "en": "Processor",
+      "zh": "显影机"
+     },
+     "value": {
+      "en": "All brands",
+      "zh": "适用所有品牌"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "developer",
+     "label": {
+      "en": "Developer",
+      "zh": "显影液"
+     },
+     "value": {
+      "en": "Kodak Gold Star or Yuanrui CTP or CTcP developer",
+      "zh": "柯达或圆睿CTP显影液或CTcP显影液"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "processingTemperature",
+     "label": {
+      "en": "Processing temperature",
+      "zh": "处理温度"
+     },
+     "value": {
+      "en": "23°C ± 2°C",
+      "zh": "23°C ± 2°C"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "developingTime",
+     "label": {
+      "en": "Developing time",
+      "zh": "显影时间"
+     },
+     "value": {
+      "en": "25 ± 5 sec",
+      "zh": "25 ± 5 sec"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "replenishment",
+     "label": {
+      "en": "Dynamic Supplement",
+      "zh": "动态补充量"
+     },
+     "value": {
+      "en": "80–120 ml/m²",
+      "zh": "80–120 ml/m²"
+     },
+     "typed": {
+      "min": 80,
+      "max": 120,
+      "unit": "ml/m²"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "safelight",
+     "label": {
+      "en": "Safelight",
+      "zh": "安全灯"
+     },
+     "value": {
+      "en": "Handle under yellow safelight (UV free)",
+      "zh": "黄色安全灯（避免UV）下操作"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "shelfLife",
+     "label": {
+      "en": "Shelf Life",
+      "zh": "保存期限"
+     },
+     "value": {
+      "en": "18 months under recommended storage conditions",
+      "zh": "推荐储存条件下保存18个月"
+     },
+     "typed": {
+      "values": [
+       18
+      ],
+      "unit": "months"
+     },
+     "source": "Product brochure, p. 7"
+    },
+    {
+     "key": "storage",
+     "label": {
+      "en": "Storage and handling",
+      "zh": "储存和处理"
+     },
+     "value": {
+      "en": "Stored in a cool and dry environment, away from excessive cold, heat and humidity.",
+      "zh": "储存在凉爽干燥的环境中，远离过冷、过热或湿度"
+     },
+     "source": "Product brochure, p. 7"
+    }
+   ]
+  },
+  {
+   "id": "positive-ps",
+   "model": "LC-I",
+   "group": "ps",
+   "name": {
+    "en": "Positive PS plate LC-I",
+    "zh": "阳图PS版 LC-I"
+   },
+   "url": "https://yuanruiplate.com/products/positive-ps-plate/",
+   "source": [
+    "Product brochure, p. 8"
+   ],
+   "specs": [
+    {
+     "key": "plateType",
+     "label": {
+      "en": "Plate Type",
+      "zh": "版材类型"
+     },
+     "value": {
+      "en": "Positive PS Plate",
+      "zh": "阳图型PS版"
+     },
+     "source": "Product brochure, p. 8"
+    },
+    {
+     "key": "application",
+     "label": {
+      "en": "Application",
+      "zh": "用途"
+     },
+     "value": {
+      "en": "Commercial and newspaper printing",
+      "zh": "商业印刷和报业印刷"
+     },
+     "source": "Product brochure, p. 8"
+    },
+    {
+     "key": "substrate",
+     "label": {
+      "en": "Substrate",
+      "zh": "基底"
+     },
+     "value": {
+      "en": "Electro chemically Grained and Cathodic lithographic Aluminum",
+      "zh": "电化学砂目以及阴极电镀平版印刷铝版基"
+     },
+     "source": "Product brochure, p. 8"
+    },
+    {
+     "key": "alloy",
+     "label": {
+      "en": "Aluminum alloy",
+      "zh": "铝合金"
+     },
+     "value": {
+      "en": "Standard 1050 and 1060 Alloy",
+      "zh": "标准1050和1060合金"
+     },
+     "source": "Product brochure, p. 8"
+    },
+    {
+     "key": "gauge",
+     "label": {
+      "en": "Gauge",
+      "zh": "厚度"
+     },
+     "value": {
+      "en": "0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm",
+      "zh": "0.15 / 0.20 / 0.25 / 0.30 / 0.40 mm"
+     },
+     "typed": {
+      "values": [
+       0.15,
+       0.2,
+       0.25,
+       0.3,
+       0.4
+      ],
+      "unit": "mm"
+     },
+     "source": "Product brochure, p. 8"
+    },
+    {
+     "key": "maxWidth",
+     "label": {
+      "en": "Maximum short grain width",
+      "zh": "最大宽度"
+     },
+     "value": {
+      "en": "1380 mm",
+      "zh": "1380 mm"
+     },
+     "typed": {
+      "values": [
+       1380
+      ],
+      "unit": "mm"
+     },
+     "source": "Product brochure, p. 8"
+    },
+    {
+     "key": "runLength",
+     "label": {
+      "en": "Length of Run",
+      "zh": "耐印率"
+     },
+     "value": {
+      "en": "50,000–80,000 impressions",
+      "zh": "5万–8万印"
+     },
+     "typed": {
+      "min": 50000,
+      "max": 80000,
+      "unit": "impressions"
+     },
+     "source": "Product brochure, p. 8"
+    },
+    {
+     "key": "runLengthBaked",
+     "label": {
+      "en": "Length of Run",
+      "zh": "耐印率"
+     },
+     "value": {
+      "en": "Over 100,000 impressions",
+      "zh": "10万印以上"
+     },
+     "source": "Product brochure, p. 8"
+    },
+    {
+     "key": "exposureEnergy",
+     "label": {
+      "en": "Exposure energy",
+      "zh": "曝光能量"
+     },
+     "value": {
+      "en": "130–180 mJ/cm²",
+      "zh": "130–180 mJ/cm²"
+     },
+     "typed": {
+      "min": 130,
+      "max": 180,
+      "unit": "mJ/cm²"
+     },
+     "source": "Product brochure, p. 8"
+    },
+    {
+     "key": "lampPower",
+     "label": {
+      "en": "Power of light",
+      "zh": "曝光灯"
+     },
+     "value": {
+      "en": "3000–5000 W",
+      "zh": "3000–5000 W"
+     },
+     "source": "Product brochure, p. 8"
+    },
+    {
+     "key": "wavelength",
+     "label": {
+      "en": "Photosensitive Wave Length",
+      "zh": "感光波长"
+     },
+     "value": {
+      "en": "320–405 nm",
+      "zh": "320–405 nm"
+     },
+     "source": "Product brochure, p. 8"
+    },
+    {
+     "key": "resolution",
+     "label": {
+      "en": "Resolution",
+      "zh": "分辨率"
+     },
+     "value": {
+      "en": "2–98% LPI 200",
+      "zh": "2–98% LPI 200"
+     },
+     "source": "Product brochure, p. 8"
+    },
+    {
+     "key": "coatingColor",
+     "label": {
+      "en": "Coating color",
+      "zh": "涂层颜色"
+     },
+     "value": {
+      "en": "Green",
+      "zh": "绿色"
+     },
+     "source": "Product brochure, p. 8"
+    },
+    {
+     "key": "processor",
+     "label": {
+      "en": "Processor",
+      "zh": "显影机"
+     },
+     "value": {
+      "en": "All brands, or manual processing",
+      "zh": "适用于所有品牌或者人工操作"
+     },
+     "source": "Product brochure, p. 8"
+    },
+    {
+     "key": "developer",
+     "label": {
+      "en": "Developer",
+      "zh": "显影液"
+     },
+     "value": {
+      "en": "Kodak Gold Star or Yuanrui PS or 4% Na₂SiO₃ developer",
+      "zh": "柯达或圆睿PS显影液或4%硅酸钠显影液"
+     },
+     "source": "Product brochure, p. 8"
+    },
+    {
+     "key": "processingTemperature",
+     "label": {
+      "en": "Processing temperature",
+      "zh": "处理温度"
+     },
+     "value": {
+      "en": "23°C ± 2°C",
+      "zh": "23°C ± 2°C"
+     },
+     "source": "Product brochure, p. 8"
+    },
+    {
+     "key": "developingTime",
+     "label": {
+      "en": "Developing time",
+      "zh": "显影时间"
+     },
+     "value": {
+      "en": "25 ± 5 sec",
+      "zh": "25 ± 5 sec"
+     },
+     "source": "Product brochure, p. 8"
+    },
+    {
+     "key": "safelight",
+     "label": {
+      "en": "Safelight",
+      "zh": "安全灯"
+     },
+     "value": {
+      "en": "Handle under yellow safelight (UV free)",
+      "zh": "黄色安全灯（避免UV）下操作"
+     },
+     "source": "Product brochure, p. 8"
+    },
+    {
+     "key": "shelfLife",
+     "label": {
+      "en": "Shelf Life",
+      "zh": "保存期限"
+     },
+     "value": {
+      "en": "18 months under recommended storage conditions",
+      "zh": "推荐储存条件下保存18个月"
+     },
+     "typed": {
+      "values": [
+       18
+      ],
+      "unit": "months"
+     },
+     "source": "Product brochure, p. 8"
+    },
+    {
+     "key": "storage",
+     "label": {
+      "en": "Storage and handling",
+      "zh": "储存和处理"
+     },
+     "value": {
+      "en": "Stored in a cool and dry environment, away from excessive cold, heat and humidity.",
+      "zh": "储存在凉爽干燥的环境中，远离过冷、过热或湿度"
+     },
+     "source": "Product brochure, p. 8"
+    }
+   ]
+  },
+  {
+   "id": "ctp-developer",
+   "model": null,
+   "group": "chemistry",
+   "name": {
+    "en": "CTP developer",
+    "zh": "CTP显影液"
+   },
+   "url": "https://yuanruiplate.com/products/ctp-developer/",
+   "source": [
+    "Group product pages"
+   ],
+   "specs": []
+  },
+  {
+   "id": "ctp-replenisher",
+   "model": null,
+   "group": "chemistry",
+   "name": {
+    "en": "CTP replenisher",
+    "zh": "CTP补充液"
+   },
+   "url": "https://yuanruiplate.com/products/ctp-replenisher/",
+   "source": [
+    "Group product pages"
+   ],
+   "specs": []
+  }
+ ]
+}
